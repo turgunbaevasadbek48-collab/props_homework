@@ -1,0 +1,82 @@
+.banner {
+    color: #D2FF3A;
+    background-color: black;
+}
+
+.ba-div {
+    padding-top: 100px;
+    padding-left: 20px;
+}
+
+.ba-div div {
+    width: 500px;
+    height: 400px;
+    padding-top: 30px;
+    padding-left: 30px;
+    background-color: #D2FF3A0D;
+}
+
+.ba-div button {
+    width: 70px;
+    height: 30px;
+    border: none;
+    color: #D2FF3A;
+    margin-left: 370px;
+    background-color: #D2FF3A26;
+}
+
+.ba-div h3 {
+    font-size: 23px;
+    color: white;
+}
+
+.ba-div p {
+    width: 500px;
+    font-size: 16px;
+    color: #D2FF3A;
+}
+
+.ba-div li {
+    font-size: 18px;
+    margin-left: 20px;
+}
+
+.div1 {
+    margin-left: 620px;
+}
+
+.div3 {
+    margin-left: 620px;
+}
+
+.div5 {
+    margin-left: 620px;
+}
+
+.ba-div2 {
+    padding-top: 200px;
+}
+
+.ba-div2 h2 {
+    width: 500px;
+    font-style: italic;
+    font-size: 95px;
+    color: white;
+    margin-left: 380px;
+}
+
+.ba-div2 p {
+    font-size: 18px;
+    font-style: italic;
+    margin-left: 350px;
+}
+
+.span {
+    color: black;
+}
+
+.ba-div2-1 {
+    width: 90%;
+    height: 1400px;
+    margin-left: 50px;      
+}
